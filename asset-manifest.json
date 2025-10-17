@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ProStartPro/static/css/main.6421273a.css",
+    "main.js": "/ProStartPro/static/js/main.d757dce9.js",
+    "static/media/Slide-1.jpg": "/ProStartPro/static/media/Slide-1.87b9505b0b3f004da172.jpg",
+    "static/media/Slide-2.jpg": "/ProStartPro/static/media/Slide-2.6d5d87bcccd9491252a3.jpg",
+    "index.html": "/ProStartPro/index.html",
+    "main.6421273a.css.map": "/ProStartPro/static/css/main.6421273a.css.map",
+    "main.d757dce9.js.map": "/ProStartPro/static/js/main.d757dce9.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6421273a.css",
+    "static/js/main.d757dce9.js"
+  ]
+}
